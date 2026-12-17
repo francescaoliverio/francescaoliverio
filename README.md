@@ -34,7 +34,7 @@ Languages:  Italian (native), English (C1)
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,html,css,sass,js,ts,react,nextjs,flutter,dart,tailwind,bootstrap,vite,wordpress,git,github&theme=dark&perline=8">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma%2Chtml%2Ccss%2Csass%2Cjs%2Cts%2Creact%2Cnextjs%2Cflutter%2Cdart%2Ctailwind%2Cbootstrap%2Cvite%2Cwordpress%2Cgit%2Cgithub&theme=dark&perline=8">
   <img src="https://skillicons.dev/icons?i=figma,html,css,sass,js,ts,react,nextjs,flutter,dart,tailwind,bootstrap,vite,wordpress,git,github&theme=light&perline=8" alt="Figma, HTML, CSS, Sass, JavaScript, TypeScript, React, Next.js, Flutter, Dart, Tailwind, Bootstrap, Vite, WordPress, Git, GitHub">
 </picture>
 
