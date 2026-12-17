@@ -17,7 +17,8 @@ I have a dual soul, both **creative and logical**: technical precision and probl
 </div>
 
 ```yaml
-Focus:      React/Next.js, React Native, Flutter, UX/UI design
+Focus:      React/Next.js, TypeScript
+Also:       React Native, Flutter, UX/UI design
 Education:  Web & Mobile App Development (2025-now)
             Graphic & Web Design (2023-2024)
 Languages:  Italian (native), English (C1)
@@ -27,9 +28,10 @@ Languages:  Italian (native), English (C1)
 
 | Project | What | Stack |
 |---|---|---|
-| [Will of the Void](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-void-frontend) | [**🌐 Live!**](https://willofthevoid.horizonglitchstudio.workers.dev) Digital collectible card game. Team project. | React, TypeScript, Vite |
-| [Match to Match](https://github.com/francescaoliverio/match-to-match-react-js) | Find people to play a sport or game with. Team project. | React, Tailwind, Vite |
-| [BeatCraft](https://github.com/francescaoliverio/flutter_beatcraft) | Track remixing app: timeline editor, player, Jamendo feed. | Flutter, Riverpod |
+| [Will of the Void](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-void-frontend) [**🌐 Live!**](https://willofthevoid.horizonglitchstudio.workers.dev) | Digital collectible card game. Team lead and frontend lead of 9-person group project. | React, TypeScript, Vite |
+| [Match to Match](https://github.com/francescaoliverio/match-to-match-react-js) | Find people to play a sport or game with. 4-person team project. | React, Tailwind, Vite |
+| [Italian Meals](https://github.com/francescaoliverio/italian-meals-app-react-native) | Browse Italian dishes from TheMealDB and save favorites. | React Native, TypeScript, Expo |
+| [BeatCraft](https://github.com/francescaoliverio/flutter_beatcraft) | Play and remix tracks: timeline editor, player, feed. | Flutter, Riverpod |
 
 ## Stack
 
