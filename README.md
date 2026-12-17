@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**francescaoliverio/francescaoliverio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/avatar-dark.svg">
+  <img src="./assets/avatar-light.svg" alt="ASCII art of my avatar: a cat-fox in a black hoodie in front of a purple planet" width="360">
+</picture>
 
-Here are some ideas to get you started:
+# Francesca Oliverio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Frontend Developer · Turin, Italy
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5A28C8?style=for-the-badge)](https://www.linkedin.com/in/francesca-oliverio/)
+[![Email](https://img.shields.io/badge/Email-E0442A?style=for-the-badge)](mailto:francesca.oliverio@edu-its.it)
+
+
+I have a dual soul, both **creative and logical**: technical precision and problem solving, with care for design and inclusive UX.
+</div>
+
+```yaml
+Focus:      React/Next.js, React Native, Flutter, UX/UI design
+Education:  Web & Mobile App Development (2025-now)
+            Graphic & Web Design (2023-2024)
+Languages:  Italian (native), English (C1)
+```
+
+## Projects
+
+| Project | What | Stack |
+|---|---|---|
+| [Will of the Void](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-void-frontend) | [**🌐 Live!**](https://willofthevoid.horizonglitchstudio.workers.dev) Digital collectible card game. Team project. | React, TypeScript, Vite |
+| [Match to Match](https://github.com/francescaoliverio/match-to-match-react-js) | Find people to play a sport or game with. Team project. | React, Tailwind, Vite |
+| [BeatCraft](https://github.com/francescaoliverio/flutter_beatcraft) | Track remixing app: timeline editor, player, Jamendo feed. | Flutter, Riverpod |
+
+## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,html,css,sass,js,ts,react,nextjs,flutter,dart,tailwind,bootstrap,vite,wordpress,git,github&theme=dark&perline=8">
+  <img src="https://skillicons.dev/icons?i=figma,html,css,sass,js,ts,react,nextjs,flutter,dart,tailwind,bootstrap,vite,wordpress,git,github&theme=light&perline=8" alt="Figma, HTML, CSS, Sass, JavaScript, TypeScript, React, Next.js, Flutter, Dart, Tailwind, Bootstrap, Vite, WordPress, Git, GitHub">
+</picture>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/francescaoliverio/francescaoliverio/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/francescaoliverio/francescaoliverio/output/snake-light.svg" alt="Snake eating my GitHub contribution graph">
+</picture>
