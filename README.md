@@ -28,6 +28,7 @@ Languages:  Italian (native), English (C1)
 
 | Project | What | Stack |
 |---|---|---|
+| [Pari e patta](https://github.com/francescaoliverio/pari-e-patta-accounting) [**🌐 Live!**](https://pari-e-patta.francesca-oliverio.workers.dev) | Turns bank exports into shared expenses for two people. Personal project. | React, TypeScript, Vite |
 | [Will of the Void](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-void-frontend) [**🌐 Live!**](https://willofthevoid.horizonglitchstudio.workers.dev) | Digital collectible card game. Team lead and frontend lead of 9-person group project. | React, TypeScript, Vite |
 | [Match to Match](https://github.com/francescaoliverio/match-to-match-react-js) | Find people to play a sport or game with. 4-person team project. | React, Tailwind, Vite |
 | [Italian Meals](https://github.com/francescaoliverio/italian-meals-app-react-native) | Browse Italian dishes from TheMealDB and save favorites. | React Native, TypeScript, Expo |
